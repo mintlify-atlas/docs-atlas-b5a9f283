@@ -1,97 +1,73 @@
 ---
-title: "Introduction"
-description: "Welcome to the new home for your documentation"
+title: "Nx — Smart Monorepos, Fast Builds"
+description: "The monorepo platform that amplifies developers and AI agents. Nx optimizes your builds, scales your CI, and fixes failed PRs automatically."
 ---
 
-## Setting up
+Nx is a build system for monorepos. It helps you **develop faster** and **keep CI fast** as your codebase scales — from a single project to thousands of packages across any language or framework.
 
-Get your documentation site up and running in minutes.
+## Get started
 
-<Card
-  title="Start here"
-  icon="rocket"
-  href="/quickstart"
-  horizontal
->
-  Follow our three step quickstart guide.
-</Card>
-
-## Make it yours
-
-Design a docs site that looks great and empowers your users.
-
-<Columns cols={2}>
-  <Card
-    title="Edit locally"
-    icon="pen-to-square"
-    href="/development"
-  >
-    Edit your docs locally and preview them in real time.
+<CardGroup cols={2}>
+  <Card title="Introduction" icon="book-open" href="/getting-started/introduction">
+    Learn what Nx is and how it solves monorepo scaling challenges.
   </Card>
-  <Card
-    title="Customize your site"
-    icon="palette"
-    href="/essentials/settings"
-  >
-    Customize the design and colors of your site to match your brand.
+  <Card title="Installation" icon="download" href="/getting-started/installation">
+    Install Nx and set up your first workspace in minutes.
   </Card>
-    <Card
-    title="Set up navigation"
-    icon="map"
-    href="/essentials/navigation"
-  >
-    Organize your docs to help users find what they need and succeed with your product.
+  <Card title="Quickstart" icon="rocket" href="/getting-started/quickstart">
+    Build your first Nx workspace and run your first cached task.
   </Card>
-  <Card
-    title="API documentation"
-    icon="terminal"
-    href="/api-reference/introduction"
-  >
-    Auto-generate API documentation from OpenAPI specifications.
+  <Card title="Add to existing project" icon="plus" href="/getting-started/add-to-existing-project">
+    Adopt Nx incrementally in any npm, pnpm, or yarn workspace.
   </Card>
-</Columns>
+</CardGroup>
 
-## Create beautiful pages
+## Core capabilities
 
-Everything you need to create world-class documentation.
+<CardGroup cols={2}>
+  <Card title="Run tasks" icon="play" href="/features/run-tasks">
+    Orchestrate builds, tests, and lints across your entire monorepo.
+  </Card>
+  <Card title="Cache task results" icon="database" href="/features/cache-task-results">
+    Never rebuild what hasn't changed. Local and remote caching built in.
+  </Card>
+  <Card title="Affected builds" icon="code-branch" href="/features/affected-builds">
+    Only run tasks for projects affected by your code changes.
+  </Card>
+  <Card title="CI orchestration" icon="server" href="/features/ci-orchestration">
+    Distribute tasks across machines and slash your CI pipeline time.
+  </Card>
+  <Card title="Self-healing CI" icon="wrench" href="/features/self-healing-ci">
+    AI agents that detect failures, find root causes, and fix broken PRs.
+  </Card>
+  <Card title="Generate code" icon="wand-magic-sparkles" href="/features/generate-code">
+    Scaffold projects, libraries, and components with powerful generators.
+  </Card>
+</CardGroup>
 
-<Columns cols={2}>
-  <Card
-    title="Write with MDX"
-    icon="pen-fancy"
-    href="/essentials/markdown"
-  >
-    Use MDX to style your docs pages.
-  </Card>
-  <Card
-    title="Code samples"
-    icon="code"
-    href="/essentials/code"
-  >
-    Add sample code to demonstrate how to use your product.
-  </Card>
-  <Card
-    title="Images"
-    icon="image"
-    href="/essentials/images"
-  >
-    Display images and other media.
-  </Card>
-  <Card
-    title="Reusable snippets"
-    icon="recycle"
-    href="/essentials/reusable-snippets"
-  >
-    Write once and reuse across your docs.
-  </Card>
-</Columns>
+## Explore Nx
 
-## Need inspiration?
+<CardGroup cols={3}>
+  <Card title="Core concepts" icon="lightbulb" href="/concepts/mental-model">
+    Understand how Nx's task graph, caching, and plugin system work.
+  </Card>
+  <Card title="Extend Nx" icon="puzzle-piece" href="/extending-nx/overview">
+    Build your own generators, executors, and plugins.
+  </Card>
+  <Card title="CLI reference" icon="terminal" href="/reference/cli-overview">
+    Full reference for every Nx command and flag.
+  </Card>
+  <Card title="Configuration" icon="gear" href="/reference/nx-json">
+    Configure workspaces, projects, and task pipelines.
+  </Card>
+  <Card title="Plugin index" icon="grid" href="/reference/plugins/react">
+    Explore official Nx plugins for React, Angular, Node, and more.
+  </Card>
+  <Card title="AI setup" icon="robot" href="/getting-started/ai-setup">
+    Configure Nx for AI-native development with MCP and agent tools.
+  </Card>
+</CardGroup>
 
-<Card
-  title="See complete examples"
-  icon="stars"
-  href="https://mintlify.com/customers"
->
-  Browse our showcase of exceptional documentation sites.
-</Card>
+<Note>
+  Nx works with any language or framework. Official plugins cover React, Angular, Node.js, Next.js, Vite, Webpack, Jest, Gradle, and many more. See the [Plugin Index](/reference/plugins/react) to find the right plugin for your stack.
+</Note>

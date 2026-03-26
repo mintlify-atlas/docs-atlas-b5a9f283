@@ -1,122 +1,129 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
-  "name": "Mint Starter Kit",
+  "name": "Nx",
+  "theme": "aspen",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#ccd4e4",
+    "light": "#e6eefb",
+    "dark": "#69acf4"
   },
   "favicon": "/favicon.svg",
+  "logo": {
+    "light": "https://media.brand.dev/5f57f10b-0d69-4107-8f79-6f6acd649214.png",
+    "dark": "https://media.brand.dev/5f57f10b-0d69-4107-8f79-6f6acd649214.png"
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/nrwl/nx"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/nrwl/nx",
+      "x": "https://x.com/nxdevtools"
+    }
+  },
   "navigation": {
     "tabs": [
       {
-        "tab": "Guides",
+        "tab": "Documentation",
         "groups": [
           {
-            "group": "Getting started",
+            "group": "Get Started",
             "pages": [
-              "index",
-              "quickstart",
-              "development"
+              "getting-started/introduction",
+              "getting-started/installation",
+              "getting-started/quickstart",
+              "getting-started/add-to-existing-project",
+              "getting-started/ai-setup"
             ]
           },
           {
-            "group": "Customization",
+            "group": "Core Concepts",
             "pages": [
-              "essentials/settings",
-              "essentials/navigation"
+              "concepts/mental-model",
+              "concepts/how-caching-works",
+              "concepts/task-pipeline",
+              "concepts/project-graph",
+              "concepts/nx-plugins",
+              "concepts/inferred-tasks"
             ]
           },
           {
-            "group": "Writing content",
+            "group": "Platform Features",
             "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
+              "features/run-tasks",
+              "features/cache-task-results",
+              "features/affected-builds",
+              "features/generate-code",
+              "features/enforce-module-boundaries",
+              "features/ci-orchestration",
+              "features/self-healing-ci",
+              "features/release-management"
             ]
           },
           {
-            "group": "AI tools",
+            "group": "Extending Nx",
             "pages": [
-              "ai-tools/cursor",
-              "ai-tools/claude-code",
-              "ai-tools/windsurf"
+              "extending-nx/overview",
+              "extending-nx/local-generators",
+              "extending-nx/local-executors",
+              "extending-nx/create-plugin",
+              "extending-nx/project-graph-plugins"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/ci-setup",
+              "guides/module-federation",
+              "guides/migrate-to-nx",
+              "guides/troubleshooting"
             ]
           }
         ]
       },
       {
-        "tab": "API reference",
+        "tab": "Reference",
         "groups": [
           {
-            "group": "API documentation",
+            "group": "CLI Commands",
             "pages": [
-              "api-reference/introduction"
+              "reference/cli-overview",
+              "reference/cli/run",
+              "reference/cli/generate",
+              "reference/cli/affected",
+              "reference/cli/run-many",
+              "reference/cli/migrate",
+              "reference/cli/release",
+              "reference/cli/graph"
             ]
           },
           {
-            "group": "Endpoint examples",
+            "group": "Configuration",
             "pages": [
-              "api-reference/endpoint/get",
-              "api-reference/endpoint/create",
-              "api-reference/endpoint/delete",
-              "api-reference/endpoint/webhook"
+              "reference/nx-json",
+              "reference/project-configuration",
+              "reference/inputs",
+              "reference/environment-variables"
+            ]
+          },
+          {
+            "group": "Plugin Index",
+            "pages": [
+              "reference/plugins/react",
+              "reference/plugins/angular",
+              "reference/plugins/node",
+              "reference/plugins/next",
+              "reference/plugins/vite",
+              "reference/plugins/webpack",
+              "reference/plugins/jest",
+              "reference/plugins/gradle"
             ]
           }
         ]
       }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
-  "navbar": {
-    "links": [
-      {
-        "label": "Support",
-        "href": "mailto:hi@mintlify.com"
-      }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://dashboard.mintlify.com"
-    }
-  },
-  "contextual": {
-    "options": [
-     "copy",
-     "view",
-     "chatgpt",
-     "claude",
-     "perplexity",
-     "mcp",
-     "cursor",
-     "vscode"
-   ]
-  },
-  "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
-    }
+    ]
   }
 }

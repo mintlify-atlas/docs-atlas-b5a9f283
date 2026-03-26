@@ -1,0 +1,154 @@
+{
+  "projectType": "framework",
+  "projectName": "Nx",
+  "projectDescription": "Nx is a smart monorepo build system with intelligent caching, task orchestration, and integrated CI tooling that scales from solo projects to large enterprise codebases.",
+  "theme": "aspen",
+  "primaryColor": "#ccd4e4",
+  "lightColor": "#e6eefb",
+  "darkColor": "#69acf4",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "getting-started/introduction",
+              "getting-started/installation",
+              "getting-started/quickstart",
+              "getting-started/add-to-existing-project",
+              "getting-started/ai-setup"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/mental-model",
+              "concepts/how-caching-works",
+              "concepts/task-pipeline",
+              "concepts/project-graph",
+              "concepts/nx-plugins",
+              "concepts/inferred-tasks"
+            ]
+          },
+          {
+            "group": "Platform Features",
+            "pages": [
+              "features/run-tasks",
+              "features/cache-task-results",
+              "features/affected-builds",
+              "features/generate-code",
+              "features/enforce-module-boundaries",
+              "features/ci-orchestration",
+              "features/self-healing-ci",
+              "features/release-management"
+            ]
+          },
+          {
+            "group": "Extending Nx",
+            "pages": [
+              "extending-nx/overview",
+              "extending-nx/local-generators",
+              "extending-nx/local-executors",
+              "extending-nx/create-plugin",
+              "extending-nx/project-graph-plugins"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/ci-setup",
+              "guides/module-federation",
+              "guides/migrate-to-nx",
+              "guides/troubleshooting"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Reference",
+        "groups": [
+          {
+            "group": "CLI Commands",
+            "pages": [
+              "reference/cli-overview",
+              "reference/cli/run",
+              "reference/cli/generate",
+              "reference/cli/affected",
+              "reference/cli/run-many",
+              "reference/cli/migrate",
+              "reference/cli/release",
+              "reference/cli/graph"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "reference/nx-json",
+              "reference/project-configuration",
+              "reference/inputs",
+              "reference/environment-variables"
+            ]
+          },
+          {
+            "group": "Plugin Index",
+            "pages": [
+              "reference/plugins/react",
+              "reference/plugins/angular",
+              "reference/plugins/node",
+              "reference/plugins/next",
+              "reference/plugins/vite",
+              "reference/plugins/webpack",
+              "reference/plugins/jest",
+              "reference/plugins/gradle"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Smart task caching — never rebuild what hasn't changed",
+    "Affected builds — run only tasks impacted by your changes",
+    "Distributed task execution (Nx Agents) across CI machines",
+    "Self-healing CI — AI agent that detects, analyzes, and fixes failed pipelines",
+    "Rich plugin ecosystem supporting React, Angular, Node, Next.js, Vite, Webpack, Jest, Gradle, and more",
+    "Project graph visualization and module boundary enforcement",
+    "Code generators and executors for scaffolding and automation",
+    "Nx Release for versioning and publishing monorepo packages",
+    "MCP server integration for AI-native development workflows",
+    "First-class support for polyglot monorepos (TypeScript, Java, Kotlin, Rust, .NET)"
+  ],
+  "publicApiSurface": [
+    "nx run <project>:<target>",
+    "nx run-many -t <target>",
+    "nx affected -t <target>",
+    "nx generate <generator>",
+    "nx migrate",
+    "nx release",
+    "nx graph",
+    "nx sync",
+    "nx init",
+    "nx add <plugin>",
+    "nx import",
+    "nx format",
+    "nx reset",
+    "nx watch",
+    "nx exec",
+    "nx list",
+    "nx show",
+    "nx connect",
+    "nx fix-ci",
+    "@nx/devkit: generateFiles()",
+    "@nx/devkit: formatFiles()",
+    "@nx/devkit: addDependenciesToPackageJson()",
+    "@nx/devkit: readProjectConfiguration()",
+    "@nx/devkit: updateProjectConfiguration()",
+    "@nx/devkit: runTasksInSerial()",
+    "@nx/devkit: parseTargetString()",
+    "@nx/devkit: names()",
+    "@nx/devkit: offsetFromRoot()",
+    "@nx/devkit: visitNotIgnoredFiles()"
+  ]
+}
